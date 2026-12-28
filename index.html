@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Калькулятор витрат пального та вартості автомобільної поїздки">
+    <title>Fuel Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>Fuel Calculator</h1>
+    <p>Калькулятор витрат пального</p>
+
+    <nav>
+        <a href="#about">Про ресурс</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#formulas">Формули</a>
+    </nav>
+</header>
+
+<main>
+
+    <section id="about">
+        <h2>Планування автомобільної поїздки</h2>
+
+        <p>
+            Калькулятор дозволяє визначити необхідну кількість
+            пального, загальну вартість поїздки та витрати
+            на одного учасника.
+        </p>
+
+        <a class="button" href="#calculator">
+            Розрахувати витрати
+        </a>
+    </section>
+
+    <section id="calculator">
+        <h2>Калькулятор</h2>
+
+        <div class="calculator-container">
+
+            <form id="fuel-form">
+
+                <label for="distance">Відстань (км):</label>
+                <input type="number" id="distance"
+                       min="0.1" step="0.1" required>
+
+                <label for="consumption">
+                    Витрата пального (л/100 км):
+                </label>
+                <input type="number" id="consumption"
+                       min="0.1" step="0.1" required>
+
+                <label for="price">Ціна пального (грн/л):</label>
+                <input type="number" id="price"
+                       min="0.01" step="0.01" required>
+
+                <label for="passengers">
+                    Кількість учасників поїздки:
+                </label>
+                <input type="number" id="passengers"
+                       min="1" step="1" value="1" required>
+
+                <div class="checkbox-container">
+                    <input type="checkbox" id="round-trip">
+                    <label for="round-trip">
+                        Врахувати зворотну дорогу
+                    </label>
+                </div>
+
+                <button type="submit">Розрахувати</button>
+                <button type="reset">Очистити</button>
+
+            </form>
+
+            <div class="results" aria-live="polite">
+                <h3>Результати розрахунку</h3>
+
+                <p>Загальна відстань:</p>
+                <p class="result-value">
+                    <span id="total-distance">0</span> км
+                </p>
+
+                <p>Необхідна кількість пального:</p>
+                <p class="result-value">
+                    <span id="total-fuel">0</span> л
+                </p>
+
+                <p>Загальна вартість поїздки:</p>
+                <p class="result-value">
+                    <span id="total-cost">0</span> грн
+                </p>
+
+                <p>Вартість на одну особу:</p>
+                <p class="result-value">
+                    <span id="person-cost">0</span> грн
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="formulas">
+        <h2>Формули розрахунку</h2>
+
+        <ul>
+            <li>
+                Кількість пального = відстань × витрата пального / 100.
+            </li>
+            <li>
+                Вартість поїздки = кількість пального × ціна за літр.
+            </li>
+            <li>
+                Вартість на одну особу = загальна вартість /
+                кількість учасників.
+            </li>
+            <li>
+                При врахуванні зворотної дороги відстань подвоюється.
+            </li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>Fuel Calculator</p>
+    <p>Навчальний вебресурс</p>
+    <p>Братащук І. М. | КІУКІ 24-1 | 2026</p>
+</footer>
+
+</body>
+</html>
