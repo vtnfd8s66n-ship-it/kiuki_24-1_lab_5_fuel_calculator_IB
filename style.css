@@ -152,6 +152,17 @@ button:hover {
     background-color: #263238;
 }
 
+footer {
+    background-color: #263238;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
 .results h3 {
     margin-top: 0;
 }
@@ -170,17 +181,6 @@ button:hover {
 
 #formulas li {
     margin-bottom: 10px;
-}
-
-footer {
-    background-color: #263238;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-footer p {
-    margin: 5px 0;
 }
 
 @media (width <= 750px) {
